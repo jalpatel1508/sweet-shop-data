@@ -91,10 +91,17 @@
   "subtotal": 2420,
   "discount": 0,
   "total": 2420,
-  "amountPaid": 1420,
-  "amountDue": 1000,
+  "amountPaid": 1920,
+  "amountDue": 500,
   "paymentStatus": "partial",
   "paymentMode": "UPI",
   "createdAt": "2026-11-11T16:45:47.162Z",
-  "appVersion": "2.3.0"
+  "appVersion": "2.3.0",
+  "payments": [
+    {
+      "date": "2026-11-28T04:44:16.162Z",
+      "amount": 500
+    }
+  ],
+  "updatedAt": "2026-11-28T04:44:16.162Z"
 }
