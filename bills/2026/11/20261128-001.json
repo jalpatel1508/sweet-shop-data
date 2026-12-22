@@ -1,0 +1,50 @@
+{
+  "billNo": "20261128-001",
+  "date": "2026-11-28",
+  "time": "19:10",
+  "customer": {
+    "name": "Jal",
+    "phone": "9213688459"
+  },
+  "items": [
+    {
+      "itemId": 1,
+      "gu": "પ્રિમિયમ મોહનથાળ",
+      "en": "Premium Mohanthal",
+      "grams": 500,
+      "weightLabel": "500 g",
+      "qty": 1,
+      "unitPrice": 220,
+      "amount": 220
+    },
+    {
+      "itemId": 2,
+      "gu": "મગદળ",
+      "en": "Magdal",
+      "grams": 500,
+      "weightLabel": "500 g",
+      "qty": 1,
+      "unitPrice": 220,
+      "amount": 220
+    },
+    {
+      "itemId": 3,
+      "gu": "ઘીના દેવડાં",
+      "en": "Ghee na Devda",
+      "grams": 500,
+      "weightLabel": "500 g",
+      "qty": 1,
+      "unitPrice": 280,
+      "amount": 280
+    }
+  ],
+  "subtotal": 720,
+  "discount": 0,
+  "total": 720,
+  "amountPaid": 720,
+  "amountDue": 0,
+  "paymentStatus": "paid",
+  "paymentMode": "Cash",
+  "createdAt": "2026-12-22T13:40:26.216Z",
+  "appVersion": "2.3.0"
+}
